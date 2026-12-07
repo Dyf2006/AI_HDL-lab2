@@ -32,7 +32,8 @@ def main():
     repo = Path(__file__).resolve().parents[1]
     if not all((official / part / 'Makefile').is_file() for part in ('lab2_1', 'lab2_2')):
         parser.error('official_lab2 must contain both original experiment folders')
-    if destination.exists() or destination.is_relative_to(official):
+    inside_official = destination == official or official in destination.parents
+    if destination.exists() or inside_official:
         parser.error('destination must be a new directory outside the official tree')
     shutil.copytree(official, destination, ignore=shutil.ignore_patterns('build', '__pycache__'))
     for path in (repo / 'lab2').rglob('*'):
