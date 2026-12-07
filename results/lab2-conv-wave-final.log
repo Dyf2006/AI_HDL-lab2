@@ -1,0 +1,6 @@
+src/conv_accel_tb.sv:345: warning: ignoring out of bounds l-value array access image[6].
+VCD info: dumpfile /tmp/lab2-conv-final.vcd opened for output.
+[FRAME] C03 frame 1: 90 outputs in 994 cycles
+[FRAME] C03 frame 2: 90 outputs in 994 cycles
+[PASS] C03 padding_and_backpressure
+TEST CASE C03 PASSED

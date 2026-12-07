@@ -1,0 +1,5 @@
+Run directory: /workspace/scratch/2c6995ed2ace/variants/clean-default/lab2_1/build/sim/vcs/waveform_20261207T132332Z_a02d5e82
+[PASS] 05-loop.s cycles=1289 instructions=512 CPI=2.517578
+SELECTED TEST CASES PASSED (1/1)
+Run the full suite to obtain the comparable 56-case mean CPI.
+Summary: /workspace/scratch/2c6995ed2ace/variants/clean-default/lab2_1/build/sim/vcs/waveform_20261207T132332Z_a02d5e82/summary.json

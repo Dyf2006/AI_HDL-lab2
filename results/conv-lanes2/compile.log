@@ -1,0 +1,1 @@
+src/conv_accel_tb.sv:345: warning: ignoring out of bounds l-value array access image[6].

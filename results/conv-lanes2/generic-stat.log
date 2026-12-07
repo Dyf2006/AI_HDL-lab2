@@ -1,0 +1,35 @@
+     $_XOR_                        732
+
+3.25. Executing CHECK pass (checking for obvious problems).
+Checking module conv_accel...
+Found and reported 0 problems.
+
+4. Executing CHECK pass (checking for obvious problems).
+Checking module conv_accel...
+Found and reported 0 problems.
+
+5. Printing statistics.
+
+=== conv_accel ===
+
+   Number of wires:               1164
+   Number of wire bits:           7972
+   Number of public wires:         163
+   Number of public wire bits:    1335
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:               5376
+     $_AND_                       1186
+     $_DFFE_PP_                    912
+     $_MUX_                       1950
+     $_NOT_                        127
+     $_OR_                         421
+     $_SDFFE_PN0P_                  46
+     $_SDFF_PN0_                     1
+     $_SDFF_PP0_                     1
+     $_XOR_                        732
+
+End of script. Logfile hash: cdc27cd24c, CPU: user 2.14s system 0.14s, MEM: 74.68 MB peak
+Yosys 0.23 (git sha1 7ce5011c24b)
+Time spent: 28% 37x opt_expr (0 sec), 27% 1x techmap (0 sec), ...

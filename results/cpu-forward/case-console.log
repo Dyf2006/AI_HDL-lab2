@@ -1,0 +1,336 @@
+=== 00-halt.s ===
+COMMAND: ['/workspace/scratch/2c6995ed2ace/local-tools/usr/bin/vvp', '/workspace/scratch/2c6995ed2ace/upstream/lab2/lab2_1/build/sim/vcs/forward_20261207T131904Z_b74929df/compile/simv', '+program=program.mem', '+max_cycles=2000000']
+WARNING: /workspace/scratch/2c6995ed2ace/upstream/lab2/lab2_1/testbench/testbench.sv:117: $readmemh: Standard inconsistency, following 1364-2005.
+WARNING: /workspace/scratch/2c6995ed2ace/upstream/lab2/lab2_1/testbench/testbench.sv:117: $readmemh(program.mem): Not enough words in the file for the requested range [0:8191].
+[RESULT] cycles=10 instructions=1 terminal_status=2
+
+=== 00-mult-add_short.s ===
+COMMAND: ['/workspace/scratch/2c6995ed2ace/local-tools/usr/bin/vvp', '/workspace/scratch/2c6995ed2ace/upstream/lab2/lab2_1/build/sim/vcs/forward_20261207T131904Z_b74929df/compile/simv', '+program=program.mem', '+max_cycles=2000000']
+WARNING: /workspace/scratch/2c6995ed2ace/upstream/lab2/lab2_1/testbench/testbench.sv:117: $readmemh: Standard inconsistency, following 1364-2005.
+WARNING: /workspace/scratch/2c6995ed2ace/upstream/lab2/lab2_1/testbench/testbench.sv:117: $readmemh(program.mem): Not enough words in the file for the requested range [0:8191].
+[RESULT] cycles=66 instructions=15 terminal_status=2
+
+=== 01-noop.s ===
+COMMAND: ['/workspace/scratch/2c6995ed2ace/local-tools/usr/bin/vvp', '/workspace/scratch/2c6995ed2ace/upstream/lab2/lab2_1/build/sim/vcs/forward_20261207T131904Z_b74929df/compile/simv', '+program=program.mem', '+max_cycles=2000000']
+WARNING: /workspace/scratch/2c6995ed2ace/upstream/lab2/lab2_1/testbench/testbench.sv:117: $readmemh: Standard inconsistency, following 1364-2005.
+WARNING: /workspace/scratch/2c6995ed2ace/upstream/lab2/lab2_1/testbench/testbench.sv:117: $readmemh(program.mem): Not enough words in the file for the requested range [0:8191].
+[RESULT] cycles=2010 instructions=501 terminal_status=2
+
+=== 02-add.s ===
+COMMAND: ['/workspace/scratch/2c6995ed2ace/local-tools/usr/bin/vvp', '/workspace/scratch/2c6995ed2ace/upstream/lab2/lab2_1/build/sim/vcs/forward_20261207T131904Z_b74929df/compile/simv', '+program=program.mem', '+max_cycles=2000000']
+WARNING: /workspace/scratch/2c6995ed2ace/upstream/lab2/lab2_1/testbench/testbench.sv:117: $readmemh: Standard inconsistency, following 1364-2005.
+WARNING: /workspace/scratch/2c6995ed2ace/upstream/lab2/lab2_1/testbench/testbench.sv:117: $readmemh(program.mem): Not enough words in the file for the requested range [0:8191].
+[RESULT] cycles=74 instructions=17 terminal_status=2
+
+=== 03-mult-add-parallel.s ===
+COMMAND: ['/workspace/scratch/2c6995ed2ace/local-tools/usr/bin/vvp', '/workspace/scratch/2c6995ed2ace/upstream/lab2/lab2_1/build/sim/vcs/forward_20261207T131904Z_b74929df/compile/simv', '+program=program.mem', '+max_cycles=2000000']
+WARNING: /workspace/scratch/2c6995ed2ace/upstream/lab2/lab2_1/testbench/testbench.sv:117: $readmemh: Standard inconsistency, following 1364-2005.
+WARNING: /workspace/scratch/2c6995ed2ace/upstream/lab2/lab2_1/testbench/testbench.sv:117: $readmemh(program.mem): Not enough words in the file for the requested range [0:8191].
+[RESULT] cycles=40115 instructions=10028 terminal_status=2
+
+=== 03-mult-add.s ===
+COMMAND: ['/workspace/scratch/2c6995ed2ace/local-tools/usr/bin/vvp', '/workspace/scratch/2c6995ed2ace/upstream/lab2/lab2_1/build/sim/vcs/forward_20261207T131904Z_b74929df/compile/simv', '+program=program.mem', '+max_cycles=2000000']
+WARNING: /workspace/scratch/2c6995ed2ace/upstream/lab2/lab2_1/testbench/testbench.sv:117: $readmemh: Standard inconsistency, following 1364-2005.
+WARNING: /workspace/scratch/2c6995ed2ace/upstream/lab2/lab2_1/testbench/testbench.sv:117: $readmemh(program.mem): Not enough words in the file for the requested range [0:8191].
+[RESULT] cycles=1074 instructions=267 terminal_status=2
+
+=== 03-mult-stall.s ===
+COMMAND: ['/workspace/scratch/2c6995ed2ace/local-tools/usr/bin/vvp', '/workspace/scratch/2c6995ed2ace/upstream/lab2/lab2_1/build/sim/vcs/forward_20261207T131904Z_b74929df/compile/simv', '+program=program.mem', '+max_cycles=2000000']
+WARNING: /workspace/scratch/2c6995ed2ace/upstream/lab2/lab2_1/testbench/testbench.sv:117: $readmemh: Standard inconsistency, following 1364-2005.
+WARNING: /workspace/scratch/2c6995ed2ace/upstream/lab2/lab2_1/testbench/testbench.sv:117: $readmemh(program.mem): Not enough words in the file for the requested range [0:8191].
+[RESULT] cycles=715 instructions=178 terminal_status=2
+
+=== 04-branch.s ===
+COMMAND: ['/workspace/scratch/2c6995ed2ace/local-tools/usr/bin/vvp', '/workspace/scratch/2c6995ed2ace/upstream/lab2/lab2_1/build/sim/vcs/forward_20261207T131904Z_b74929df/compile/simv', '+program=program.mem', '+max_cycles=2000000']
+WARNING: /workspace/scratch/2c6995ed2ace/upstream/lab2/lab2_1/testbench/testbench.sv:117: $readmemh: Standard inconsistency, following 1364-2005.
+WARNING: /workspace/scratch/2c6995ed2ace/upstream/lab2/lab2_1/testbench/testbench.sv:117: $readmemh(program.mem): Not enough words in the file for the requested range [0:8191].
+[RESULT] cycles=2011 instructions=502 terminal_status=2
+
+=== 05-loop.s ===
+COMMAND: ['/workspace/scratch/2c6995ed2ace/local-tools/usr/bin/vvp', '/workspace/scratch/2c6995ed2ace/upstream/lab2/lab2_1/build/sim/vcs/forward_20261207T131904Z_b74929df/compile/simv', '+program=program.mem', '+max_cycles=2000000']
+WARNING: /workspace/scratch/2c6995ed2ace/upstream/lab2/lab2_1/testbench/testbench.sv:117: $readmemh: Standard inconsistency, following 1364-2005.
+WARNING: /workspace/scratch/2c6995ed2ace/upstream/lab2/lab2_1/testbench/testbench.sv:117: $readmemh(program.mem): Not enough words in the file for the requested range [0:8191].
+[RESULT] cycles=1289 instructions=512 terminal_status=2
+
+=== 05-loop1.s ===
+COMMAND: ['/workspace/scratch/2c6995ed2ace/local-tools/usr/bin/vvp', '/workspace/scratch/2c6995ed2ace/upstream/lab2/lab2_1/build/sim/vcs/forward_20261207T131904Z_b74929df/compile/simv', '+program=program.mem', '+max_cycles=2000000']
+WARNING: /workspace/scratch/2c6995ed2ace/upstream/lab2/lab2_1/testbench/testbench.sv:117: $readmemh: Standard inconsistency, following 1364-2005.
+WARNING: /workspace/scratch/2c6995ed2ace/upstream/lab2/lab2_1/testbench/testbench.sv:117: $readmemh(program.mem): Not enough words in the file for the requested range [0:8191].
+[RESULT] cycles=1813 instructions=1278 terminal_status=2
+
+=== 06-mult-lda.s ===
+COMMAND: ['/workspace/scratch/2c6995ed2ace/local-tools/usr/bin/vvp', '/workspace/scratch/2c6995ed2ace/upstream/lab2/lab2_1/build/sim/vcs/forward_20261207T131904Z_b74929df/compile/simv', '+program=program.mem', '+max_cycles=2000000']
+WARNING: /workspace/scratch/2c6995ed2ace/upstream/lab2/lab2_1/testbench/testbench.sv:117: $readmemh: Standard inconsistency, following 1364-2005.
+WARNING: /workspace/scratch/2c6995ed2ace/upstream/lab2/lab2_1/testbench/testbench.sv:117: $readmemh(program.mem): Not enough words in the file for the requested range [0:8191].
+[RESULT] cycles=552 instructions=279 terminal_status=2
+
+=== 07-btest1.s ===
+COMMAND: ['/workspace/scratch/2c6995ed2ace/local-tools/usr/bin/vvp', '/workspace/scratch/2c6995ed2ace/upstream/lab2/lab2_1/build/sim/vcs/forward_20261207T131904Z_b74929df/compile/simv', '+program=program.mem', '+max_cycles=2000000']
+WARNING: /workspace/scratch/2c6995ed2ace/upstream/lab2/lab2_1/testbench/testbench.sv:117: $readmemh: Standard inconsistency, following 1364-2005.
+WARNING: /workspace/scratch/2c6995ed2ace/upstream/lab2/lab2_1/testbench/testbench.sv:117: $readmemh(program.mem): Not enough words in the file for the requested range [0:8191].
+[RESULT] cycles=1330 instructions=228 terminal_status=2
+
+=== 07-btest2.s ===
+COMMAND: ['/workspace/scratch/2c6995ed2ace/local-tools/usr/bin/vvp', '/workspace/scratch/2c6995ed2ace/upstream/lab2/lab2_1/build/sim/vcs/forward_20261207T131904Z_b74929df/compile/simv', '+program=program.mem', '+max_cycles=2000000']
+WARNING: /workspace/scratch/2c6995ed2ace/upstream/lab2/lab2_1/testbench/testbench.sv:117: $readmemh: Standard inconsistency, following 1364-2005.
+WARNING: /workspace/scratch/2c6995ed2ace/upstream/lab2/lab2_1/testbench/testbench.sv:117: $readmemh(program.mem): Not enough words in the file for the requested range [0:8191].
+[RESULT] cycles=2266 instructions=453 terminal_status=2
+
+=== 08-parallel.s ===
+COMMAND: ['/workspace/scratch/2c6995ed2ace/local-tools/usr/bin/vvp', '/workspace/scratch/2c6995ed2ace/upstream/lab2/lab2_1/build/sim/vcs/forward_20261207T131904Z_b74929df/compile/simv', '+program=program.mem', '+max_cycles=2000000']
+WARNING: /workspace/scratch/2c6995ed2ace/upstream/lab2/lab2_1/testbench/testbench.sv:117: $readmemh: Standard inconsistency, following 1364-2005.
+WARNING: /workspace/scratch/2c6995ed2ace/upstream/lab2/lab2_1/testbench/testbench.sv:117: $readmemh(program.mem): Not enough words in the file for the requested range [0:8191].
+[RESULT] cycles=351 instructions=195 terminal_status=2
+
+=== 08-parallel_long.s ===
+COMMAND: ['/workspace/scratch/2c6995ed2ace/local-tools/usr/bin/vvp', '/workspace/scratch/2c6995ed2ace/upstream/lab2/lab2_1/build/sim/vcs/forward_20261207T131904Z_b74929df/compile/simv', '+program=program.mem', '+max_cycles=2000000']
+WARNING: /workspace/scratch/2c6995ed2ace/upstream/lab2/lab2_1/testbench/testbench.sv:117: $readmemh: Standard inconsistency, following 1364-2005.
+WARNING: /workspace/scratch/2c6995ed2ace/upstream/lab2/lab2_1/testbench/testbench.sv:117: $readmemh(program.mem): Not enough words in the file for the requested range [0:8191].
+[RESULT] cycles=1160 instructions=911 terminal_status=2
+
+=== 10-mult-ldq-nobranch.s ===
+COMMAND: ['/workspace/scratch/2c6995ed2ace/local-tools/usr/bin/vvp', '/workspace/scratch/2c6995ed2ace/upstream/lab2/lab2_1/build/sim/vcs/forward_20261207T131904Z_b74929df/compile/simv', '+program=program.mem', '+max_cycles=2000000']
+WARNING: /workspace/scratch/2c6995ed2ace/upstream/lab2/lab2_1/testbench/testbench.sv:117: $readmemh: Standard inconsistency, following 1364-2005.
+WARNING: /workspace/scratch/2c6995ed2ace/upstream/lab2/lab2_1/testbench/testbench.sv:117: $readmemh(program.mem): Not enough words in the file for the requested range [0:8191].
+[RESULT] cycles=941 instructions=218 terminal_status=2
+
+=== 10-mult-ldq.s ===
+COMMAND: ['/workspace/scratch/2c6995ed2ace/local-tools/usr/bin/vvp', '/workspace/scratch/2c6995ed2ace/upstream/lab2/lab2_1/build/sim/vcs/forward_20261207T131904Z_b74929df/compile/simv', '+program=program.mem', '+max_cycles=2000000']
+WARNING: /workspace/scratch/2c6995ed2ace/upstream/lab2/lab2_1/testbench/testbench.sv:117: $readmemh: Standard inconsistency, following 1364-2005.
+WARNING: /workspace/scratch/2c6995ed2ace/upstream/lab2/lab2_1/testbench/testbench.sv:117: $readmemh(program.mem): Not enough words in the file for the requested range [0:8191].
+[RESULT] cycles=627 instructions=326 terminal_status=2
+
+=== 11-evens.s ===
+COMMAND: ['/workspace/scratch/2c6995ed2ace/local-tools/usr/bin/vvp', '/workspace/scratch/2c6995ed2ace/upstream/lab2/lab2_1/build/sim/vcs/forward_20261207T131904Z_b74929df/compile/simv', '+program=program.mem', '+max_cycles=2000000']
+WARNING: /workspace/scratch/2c6995ed2ace/upstream/lab2/lab2_1/testbench/testbench.sv:117: $readmemh: Standard inconsistency, following 1364-2005.
+WARNING: /workspace/scratch/2c6995ed2ace/upstream/lab2/lab2_1/testbench/testbench.sv:117: $readmemh(program.mem): Not enough words in the file for the requested range [0:8191].
+[RESULT] cycles=192 instructions=83 terminal_status=2
+
+=== 11-evens_long.s ===
+COMMAND: ['/workspace/scratch/2c6995ed2ace/local-tools/usr/bin/vvp', '/workspace/scratch/2c6995ed2ace/upstream/lab2/lab2_1/build/sim/vcs/forward_20261207T131904Z_b74929df/compile/simv', '+program=program.mem', '+max_cycles=2000000']
+WARNING: /workspace/scratch/2c6995ed2ace/upstream/lab2/lab2_1/testbench/testbench.sv:117: $readmemh: Standard inconsistency, following 1364-2005.
+WARNING: /workspace/scratch/2c6995ed2ace/upstream/lab2/lab2_1/testbench/testbench.sv:117: $readmemh(program.mem): Not enough words in the file for the requested range [0:8191].
+[RESULT] cycles=494 instructions=319 terminal_status=2
+
+=== 12-copy.s ===
+COMMAND: ['/workspace/scratch/2c6995ed2ace/local-tools/usr/bin/vvp', '/workspace/scratch/2c6995ed2ace/upstream/lab2/lab2_1/build/sim/vcs/forward_20261207T131904Z_b74929df/compile/simv', '+program=program.mem', '+max_cycles=2000000']
+WARNING: /workspace/scratch/2c6995ed2ace/upstream/lab2/lab2_1/testbench/testbench.sv:117: $readmemh: Standard inconsistency, following 1364-2005.
+WARNING: /workspace/scratch/2c6995ed2ace/upstream/lab2/lab2_1/testbench/testbench.sv:117: $readmemh(program.mem): Not enough words in the file for the requested range [0:8191].
+[RESULT] cycles=321 instructions=131 terminal_status=2
+
+=== 12-copy_long.s ===
+COMMAND: ['/workspace/scratch/2c6995ed2ace/local-tools/usr/bin/vvp', '/workspace/scratch/2c6995ed2ace/upstream/lab2/lab2_1/build/sim/vcs/forward_20261207T131904Z_b74929df/compile/simv', '+program=program.mem', '+max_cycles=2000000']
+WARNING: /workspace/scratch/2c6995ed2ace/upstream/lab2/lab2_1/testbench/testbench.sv:117: $readmemh: Standard inconsistency, following 1364-2005.
+WARNING: /workspace/scratch/2c6995ed2ace/upstream/lab2/lab2_1/testbench/testbench.sv:117: $readmemh(program.mem): Not enough words in the file for the requested range [0:8191].
+[RESULT] cycles=841 instructions=591 terminal_status=2
+
+=== 13-matrix.s ===
+COMMAND: ['/workspace/scratch/2c6995ed2ace/local-tools/usr/bin/vvp', '/workspace/scratch/2c6995ed2ace/upstream/lab2/lab2_1/build/sim/vcs/forward_20261207T131904Z_b74929df/compile/simv', '+program=program.mem', '+max_cycles=2000000']
+WARNING: /workspace/scratch/2c6995ed2ace/upstream/lab2/lab2_1/testbench/testbench.sv:117: $readmemh: Standard inconsistency, following 1364-2005.
+WARNING: /workspace/scratch/2c6995ed2ace/upstream/lab2/lab2_1/testbench/testbench.sv:117: $readmemh(program.mem): Not enough words in the file for the requested range [0:8191].
+[RESULT] cycles=20324 instructions=8412 terminal_status=2
+
+=== all_JL.s ===
+COMMAND: ['/workspace/scratch/2c6995ed2ace/local-tools/usr/bin/vvp', '/workspace/scratch/2c6995ed2ace/upstream/lab2/lab2_1/build/sim/vcs/forward_20261207T131904Z_b74929df/compile/simv', '+program=program.mem', '+max_cycles=2000000']
+WARNING: /workspace/scratch/2c6995ed2ace/upstream/lab2/lab2_1/testbench/testbench.sv:117: $readmemh: Standard inconsistency, following 1364-2005.
+WARNING: /workspace/scratch/2c6995ed2ace/upstream/lab2/lab2_1/testbench/testbench.sv:117: $readmemh(program.mem): Not enough words in the file for the requested range [0:8191].
+[RESULT] cycles=60048 instructions=16339 terminal_status=2
+
+=== badnewarr.s ===
+COMMAND: ['/workspace/scratch/2c6995ed2ace/local-tools/usr/bin/vvp', '/workspace/scratch/2c6995ed2ace/upstream/lab2/lab2_1/build/sim/vcs/forward_20261207T131904Z_b74929df/compile/simv', '+program=program.mem', '+max_cycles=2000000']
+WARNING: /workspace/scratch/2c6995ed2ace/upstream/lab2/lab2_1/testbench/testbench.sv:117: $readmemh: Standard inconsistency, following 1364-2005.
+WARNING: /workspace/scratch/2c6995ed2ace/upstream/lab2/lab2_1/testbench/testbench.sv:117: $readmemh(program.mem): Not enough words in the file for the requested range [0:8191].
+[RESULT] cycles=246 instructions=50 terminal_status=3
+
+=== badsub.s ===
+COMMAND: ['/workspace/scratch/2c6995ed2ace/local-tools/usr/bin/vvp', '/workspace/scratch/2c6995ed2ace/upstream/lab2/lab2_1/build/sim/vcs/forward_20261207T131904Z_b74929df/compile/simv', '+program=program.mem', '+max_cycles=2000000']
+WARNING: /workspace/scratch/2c6995ed2ace/upstream/lab2/lab2_1/testbench/testbench.sv:117: $readmemh: Standard inconsistency, following 1364-2005.
+WARNING: /workspace/scratch/2c6995ed2ace/upstream/lab2/lab2_1/testbench/testbench.sv:117: $readmemh(program.mem): Not enough words in the file for the requested range [0:8191].
+[RESULT] cycles=2083 instructions=554 terminal_status=3
+
+=== binary_JL.s ===
+COMMAND: ['/workspace/scratch/2c6995ed2ace/local-tools/usr/bin/vvp', '/workspace/scratch/2c6995ed2ace/upstream/lab2/lab2_1/build/sim/vcs/forward_20261207T131904Z_b74929df/compile/simv', '+program=program.mem', '+max_cycles=2000000']
+WARNING: /workspace/scratch/2c6995ed2ace/upstream/lab2/lab2_1/testbench/testbench.sv:117: $readmemh: Standard inconsistency, following 1364-2005.
+WARNING: /workspace/scratch/2c6995ed2ace/upstream/lab2/lab2_1/testbench/testbench.sv:117: $readmemh(program.mem): Not enough words in the file for the requested range [0:8191].
+[RESULT] cycles=45446 instructions=12674 terminal_status=2
+
+=== btest1.s ===
+COMMAND: ['/workspace/scratch/2c6995ed2ace/local-tools/usr/bin/vvp', '/workspace/scratch/2c6995ed2ace/upstream/lab2/lab2_1/build/sim/vcs/forward_20261207T131904Z_b74929df/compile/simv', '+program=program.mem', '+max_cycles=2000000']
+WARNING: /workspace/scratch/2c6995ed2ace/upstream/lab2/lab2_1/testbench/testbench.sv:117: $readmemh: Standard inconsistency, following 1364-2005.
+WARNING: /workspace/scratch/2c6995ed2ace/upstream/lab2/lab2_1/testbench/testbench.sv:117: $readmemh(program.mem): Not enough words in the file for the requested range [0:8191].
+[RESULT] cycles=1338 instructions=230 terminal_status=2
+
+=== btest2.s ===
+COMMAND: ['/workspace/scratch/2c6995ed2ace/local-tools/usr/bin/vvp', '/workspace/scratch/2c6995ed2ace/upstream/lab2/lab2_1/build/sim/vcs/forward_20261207T131904Z_b74929df/compile/simv', '+program=program.mem', '+max_cycles=2000000']
+WARNING: /workspace/scratch/2c6995ed2ace/upstream/lab2/lab2_1/testbench/testbench.sv:117: $readmemh: Standard inconsistency, following 1364-2005.
+WARNING: /workspace/scratch/2c6995ed2ace/upstream/lab2/lab2_1/testbench/testbench.sv:117: $readmemh(program.mem): Not enough words in the file for the requested range [0:8191].
+[RESULT] cycles=2275 instructions=456 terminal_status=2
+
+=== bubble.s ===
+COMMAND: ['/workspace/scratch/2c6995ed2ace/local-tools/usr/bin/vvp', '/workspace/scratch/2c6995ed2ace/upstream/lab2/lab2_1/build/sim/vcs/forward_20261207T131904Z_b74929df/compile/simv', '+program=program.mem', '+max_cycles=2000000']
+WARNING: /workspace/scratch/2c6995ed2ace/upstream/lab2/lab2_1/testbench/testbench.sv:117: $readmemh: Standard inconsistency, following 1364-2005.
+WARNING: /workspace/scratch/2c6995ed2ace/upstream/lab2/lab2_1/testbench/testbench.sv:117: $readmemh(program.mem): Not enough words in the file for the requested range [0:8191].
+[RESULT] cycles=13256 instructions=3462 terminal_status=3
+
+=== bubble_test.s ===
+COMMAND: ['/workspace/scratch/2c6995ed2ace/local-tools/usr/bin/vvp', '/workspace/scratch/2c6995ed2ace/upstream/lab2/lab2_1/build/sim/vcs/forward_20261207T131904Z_b74929df/compile/simv', '+program=program.mem', '+max_cycles=2000000']
+WARNING: /workspace/scratch/2c6995ed2ace/upstream/lab2/lab2_1/testbench/testbench.sv:117: $readmemh: Standard inconsistency, following 1364-2005.
+WARNING: /workspace/scratch/2c6995ed2ace/upstream/lab2/lab2_1/testbench/testbench.sv:117: $readmemh(program.mem): Not enough words in the file for the requested range [0:8191].
+[RESULT] cycles=63225 instructions=17498 terminal_status=2
+
+=== char_at_test.s ===
+COMMAND: ['/workspace/scratch/2c6995ed2ace/local-tools/usr/bin/vvp', '/workspace/scratch/2c6995ed2ace/upstream/lab2/lab2_1/build/sim/vcs/forward_20261207T131904Z_b74929df/compile/simv', '+program=program.mem', '+max_cycles=2000000']
+WARNING: /workspace/scratch/2c6995ed2ace/upstream/lab2/lab2_1/testbench/testbench.sv:117: $readmemh: Standard inconsistency, following 1364-2005.
+WARNING: /workspace/scratch/2c6995ed2ace/upstream/lab2/lab2_1/testbench/testbench.sv:117: $readmemh(program.mem): Not enough words in the file for the requested range [0:8191].
+[RESULT] cycles=3566 instructions=962 terminal_status=3
+
+=== copy.s ===
+COMMAND: ['/workspace/scratch/2c6995ed2ace/local-tools/usr/bin/vvp', '/workspace/scratch/2c6995ed2ace/upstream/lab2/lab2_1/build/sim/vcs/forward_20261207T131904Z_b74929df/compile/simv', '+program=program.mem', '+max_cycles=2000000']
+WARNING: /workspace/scratch/2c6995ed2ace/upstream/lab2/lab2_1/testbench/testbench.sv:117: $readmemh: Standard inconsistency, following 1364-2005.
+WARNING: /workspace/scratch/2c6995ed2ace/upstream/lab2/lab2_1/testbench/testbench.sv:117: $readmemh(program.mem): Not enough words in the file for the requested range [0:8191].
+[RESULT] cycles=321 instructions=131 terminal_status=2
+
+=== copy_long.s ===
+COMMAND: ['/workspace/scratch/2c6995ed2ace/local-tools/usr/bin/vvp', '/workspace/scratch/2c6995ed2ace/upstream/lab2/lab2_1/build/sim/vcs/forward_20261207T131904Z_b74929df/compile/simv', '+program=program.mem', '+max_cycles=2000000']
+WARNING: /workspace/scratch/2c6995ed2ace/upstream/lab2/lab2_1/testbench/testbench.sv:117: $readmemh: Standard inconsistency, following 1364-2005.
+WARNING: /workspace/scratch/2c6995ed2ace/upstream/lab2/lab2_1/testbench/testbench.sv:117: $readmemh(program.mem): Not enough words in the file for the requested range [0:8191].
+[RESULT] cycles=841 instructions=591 terminal_status=2
+
+=== evens.s ===
+COMMAND: ['/workspace/scratch/2c6995ed2ace/local-tools/usr/bin/vvp', '/workspace/scratch/2c6995ed2ace/upstream/lab2/lab2_1/build/sim/vcs/forward_20261207T131904Z_b74929df/compile/simv', '+program=program.mem', '+max_cycles=2000000']
+WARNING: /workspace/scratch/2c6995ed2ace/upstream/lab2/lab2_1/testbench/testbench.sv:117: $readmemh: Standard inconsistency, following 1364-2005.
+WARNING: /workspace/scratch/2c6995ed2ace/upstream/lab2/lab2_1/testbench/testbench.sv:117: $readmemh(program.mem): Not enough words in the file for the requested range [0:8191].
+[RESULT] cycles=192 instructions=83 terminal_status=2
+
+=== evens_long.s ===
+COMMAND: ['/workspace/scratch/2c6995ed2ace/local-tools/usr/bin/vvp', '/workspace/scratch/2c6995ed2ace/upstream/lab2/lab2_1/build/sim/vcs/forward_20261207T131904Z_b74929df/compile/simv', '+program=program.mem', '+max_cycles=2000000']
+WARNING: /workspace/scratch/2c6995ed2ace/upstream/lab2/lab2_1/testbench/testbench.sv:117: $readmemh: Standard inconsistency, following 1364-2005.
+WARNING: /workspace/scratch/2c6995ed2ace/upstream/lab2/lab2_1/testbench/testbench.sv:117: $readmemh(program.mem): Not enough words in the file for the requested range [0:8191].
+[RESULT] cycles=494 instructions=319 terminal_status=2
+
+=== factorial.s ===
+COMMAND: ['/workspace/scratch/2c6995ed2ace/local-tools/usr/bin/vvp', '/workspace/scratch/2c6995ed2ace/upstream/lab2/lab2_1/build/sim/vcs/forward_20261207T131904Z_b74929df/compile/simv', '+program=program.mem', '+max_cycles=2000000']
+WARNING: /workspace/scratch/2c6995ed2ace/upstream/lab2/lab2_1/testbench/testbench.sv:117: $readmemh: Standard inconsistency, following 1364-2005.
+WARNING: /workspace/scratch/2c6995ed2ace/upstream/lab2/lab2_1/testbench/testbench.sv:117: $readmemh(program.mem): Not enough words in the file for the requested range [0:8191].
+[RESULT] cycles=12864 instructions=4454 terminal_status=2
+
+=== fib.s ===
+COMMAND: ['/workspace/scratch/2c6995ed2ace/local-tools/usr/bin/vvp', '/workspace/scratch/2c6995ed2ace/upstream/lab2/lab2_1/build/sim/vcs/forward_20261207T131904Z_b74929df/compile/simv', '+program=program.mem', '+max_cycles=2000000']
+WARNING: /workspace/scratch/2c6995ed2ace/upstream/lab2/lab2_1/testbench/testbench.sv:117: $readmemh: Standard inconsistency, following 1364-2005.
+WARNING: /workspace/scratch/2c6995ed2ace/upstream/lab2/lab2_1/testbench/testbench.sv:117: $readmemh(program.mem): Not enough words in the file for the requested range [0:8191].
+[RESULT] cycles=365 instructions=148 terminal_status=2
+
+=== fib_long.s ===
+COMMAND: ['/workspace/scratch/2c6995ed2ace/local-tools/usr/bin/vvp', '/workspace/scratch/2c6995ed2ace/upstream/lab2/lab2_1/build/sim/vcs/forward_20261207T131904Z_b74929df/compile/simv', '+program=program.mem', '+max_cycles=2000000']
+WARNING: /workspace/scratch/2c6995ed2ace/upstream/lab2/lab2_1/testbench/testbench.sv:117: $readmemh: Standard inconsistency, following 1364-2005.
+WARNING: /workspace/scratch/2c6995ed2ace/upstream/lab2/lab2_1/testbench/testbench.sv:117: $readmemh(program.mem): Not enough words in the file for the requested range [0:8191].
+[RESULT] cycles=1010 instructions=628 terminal_status=2
+
+=== fib_rec.s ===
+COMMAND: ['/workspace/scratch/2c6995ed2ace/local-tools/usr/bin/vvp', '/workspace/scratch/2c6995ed2ace/upstream/lab2/lab2_1/build/sim/vcs/forward_20261207T131904Z_b74929df/compile/simv', '+program=program.mem', '+max_cycles=2000000']
+WARNING: /workspace/scratch/2c6995ed2ace/upstream/lab2/lab2_1/testbench/testbench.sv:117: $readmemh: Standard inconsistency, following 1364-2005.
+WARNING: /workspace/scratch/2c6995ed2ace/upstream/lab2/lab2_1/testbench/testbench.sv:117: $readmemh(program.mem): Not enough words in the file for the requested range [0:8191].
+[RESULT] cycles=29234 instructions=12943 terminal_status=2
+
+=== halt.s ===
+COMMAND: ['/workspace/scratch/2c6995ed2ace/local-tools/usr/bin/vvp', '/workspace/scratch/2c6995ed2ace/upstream/lab2/lab2_1/build/sim/vcs/forward_20261207T131904Z_b74929df/compile/simv', '+program=program.mem', '+max_cycles=2000000']
+WARNING: /workspace/scratch/2c6995ed2ace/upstream/lab2/lab2_1/testbench/testbench.sv:117: $readmemh: Standard inconsistency, following 1364-2005.
+WARNING: /workspace/scratch/2c6995ed2ace/upstream/lab2/lab2_1/testbench/testbench.sv:117: $readmemh(program.mem): Not enough words in the file for the requested range [0:8191].
+[RESULT] cycles=10 instructions=1 terminal_status=2
+
+=== insertion.s ===
+COMMAND: ['/workspace/scratch/2c6995ed2ace/local-tools/usr/bin/vvp', '/workspace/scratch/2c6995ed2ace/upstream/lab2/lab2_1/build/sim/vcs/forward_20261207T131904Z_b74929df/compile/simv', '+program=program.mem', '+max_cycles=2000000']
+WARNING: /workspace/scratch/2c6995ed2ace/upstream/lab2/lab2_1/testbench/testbench.sv:117: $readmemh: Standard inconsistency, following 1364-2005.
+WARNING: /workspace/scratch/2c6995ed2ace/upstream/lab2/lab2_1/testbench/testbench.sv:117: $readmemh(program.mem): Not enough words in the file for the requested range [0:8191].
+[RESULT] cycles=1447 instructions=599 terminal_status=2
+
+=== merge_sort.s ===
+COMMAND: ['/workspace/scratch/2c6995ed2ace/local-tools/usr/bin/vvp', '/workspace/scratch/2c6995ed2ace/upstream/lab2/lab2_1/build/sim/vcs/forward_20261207T131904Z_b74929df/compile/simv', '+program=program.mem', '+max_cycles=2000000']
+WARNING: /workspace/scratch/2c6995ed2ace/upstream/lab2/lab2_1/testbench/testbench.sv:117: $readmemh: Standard inconsistency, following 1364-2005.
+WARNING: /workspace/scratch/2c6995ed2ace/upstream/lab2/lab2_1/testbench/testbench.sv:117: $readmemh(program.mem): Not enough words in the file for the requested range [0:8191].
+[RESULT] cycles=103862 instructions=32203 terminal_status=2
+
+=== mult.s ===
+COMMAND: ['/workspace/scratch/2c6995ed2ace/local-tools/usr/bin/vvp', '/workspace/scratch/2c6995ed2ace/upstream/lab2/lab2_1/build/sim/vcs/forward_20261207T131904Z_b74929df/compile/simv', '+program=program.mem', '+max_cycles=2000000']
+WARNING: /workspace/scratch/2c6995ed2ace/upstream/lab2/lab2_1/testbench/testbench.sv:117: $readmemh: Standard inconsistency, following 1364-2005.
+WARNING: /workspace/scratch/2c6995ed2ace/upstream/lab2/lab2_1/testbench/testbench.sv:117: $readmemh(program.mem): Not enough words in the file for the requested range [0:8191].
+[RESULT] cycles=627 instructions=326 terminal_status=2
+
+=== mult_noLSQ_nobranch.s ===
+COMMAND: ['/workspace/scratch/2c6995ed2ace/local-tools/usr/bin/vvp', '/workspace/scratch/2c6995ed2ace/upstream/lab2/lab2_1/build/sim/vcs/forward_20261207T131904Z_b74929df/compile/simv', '+program=program.mem', '+max_cycles=2000000']
+WARNING: /workspace/scratch/2c6995ed2ace/upstream/lab2/lab2_1/testbench/testbench.sv:117: $readmemh: Standard inconsistency, following 1364-2005.
+WARNING: /workspace/scratch/2c6995ed2ace/upstream/lab2/lab2_1/testbench/testbench.sv:117: $readmemh(program.mem): Not enough words in the file for the requested range [0:8191].
+[RESULT] cycles=552 instructions=279 terminal_status=2
+
+=== objsort.s ===
+COMMAND: ['/workspace/scratch/2c6995ed2ace/local-tools/usr/bin/vvp', '/workspace/scratch/2c6995ed2ace/upstream/lab2/lab2_1/build/sim/vcs/forward_20261207T131904Z_b74929df/compile/simv', '+program=program.mem', '+max_cycles=2000000']
+WARNING: /workspace/scratch/2c6995ed2ace/upstream/lab2/lab2_1/testbench/testbench.sv:117: $readmemh: Standard inconsistency, following 1364-2005.
+WARNING: /workspace/scratch/2c6995ed2ace/upstream/lab2/lab2_1/testbench/testbench.sv:117: $readmemh(program.mem): Not enough words in the file for the requested range [0:8191].
+[RESULT] cycles=73547 instructions=19705 terminal_status=2
+
+=== parallel.s ===
+COMMAND: ['/workspace/scratch/2c6995ed2ace/local-tools/usr/bin/vvp', '/workspace/scratch/2c6995ed2ace/upstream/lab2/lab2_1/build/sim/vcs/forward_20261207T131904Z_b74929df/compile/simv', '+program=program.mem', '+max_cycles=2000000']
+WARNING: /workspace/scratch/2c6995ed2ace/upstream/lab2/lab2_1/testbench/testbench.sv:117: $readmemh: Standard inconsistency, following 1364-2005.
+WARNING: /workspace/scratch/2c6995ed2ace/upstream/lab2/lab2_1/testbench/testbench.sv:117: $readmemh(program.mem): Not enough words in the file for the requested range [0:8191].
+[RESULT] cycles=351 instructions=195 terminal_status=2
+
+=== parallel_long.s ===
+COMMAND: ['/workspace/scratch/2c6995ed2ace/local-tools/usr/bin/vvp', '/workspace/scratch/2c6995ed2ace/upstream/lab2/lab2_1/build/sim/vcs/forward_20261207T131904Z_b74929df/compile/simv', '+program=program.mem', '+max_cycles=2000000']
+WARNING: /workspace/scratch/2c6995ed2ace/upstream/lab2/lab2_1/testbench/testbench.sv:117: $readmemh: Standard inconsistency, following 1364-2005.
+WARNING: /workspace/scratch/2c6995ed2ace/upstream/lab2/lab2_1/testbench/testbench.sv:117: $readmemh(program.mem): Not enough words in the file for the requested range [0:8191].
+[RESULT] cycles=1160 instructions=911 terminal_status=2
+
+=== parsort.s ===
+COMMAND: ['/workspace/scratch/2c6995ed2ace/local-tools/usr/bin/vvp', '/workspace/scratch/2c6995ed2ace/upstream/lab2/lab2_1/build/sim/vcs/forward_20261207T131904Z_b74929df/compile/simv', '+program=program.mem', '+max_cycles=2000000']
+WARNING: /workspace/scratch/2c6995ed2ace/upstream/lab2/lab2_1/testbench/testbench.sv:117: $readmemh: Standard inconsistency, following 1364-2005.
+WARNING: /workspace/scratch/2c6995ed2ace/upstream/lab2/lab2_1/testbench/testbench.sv:117: $readmemh(program.mem): Not enough words in the file for the requested range [0:8191].
+[RESULT] cycles=17679 instructions=11107 terminal_status=2
+
+=== power_JL.s ===
+COMMAND: ['/workspace/scratch/2c6995ed2ace/local-tools/usr/bin/vvp', '/workspace/scratch/2c6995ed2ace/upstream/lab2/lab2_1/build/sim/vcs/forward_20261207T131904Z_b74929df/compile/simv', '+program=program.mem', '+max_cycles=2000000']
+WARNING: /workspace/scratch/2c6995ed2ace/upstream/lab2/lab2_1/testbench/testbench.sv:117: $readmemh: Standard inconsistency, following 1364-2005.
+WARNING: /workspace/scratch/2c6995ed2ace/upstream/lab2/lab2_1/testbench/testbench.sv:117: $readmemh(program.mem): Not enough words in the file for the requested range [0:8191].
+[RESULT] cycles=8992 instructions=2496 terminal_status=2
+
+=== queue_mod.s ===
+COMMAND: ['/workspace/scratch/2c6995ed2ace/local-tools/usr/bin/vvp', '/workspace/scratch/2c6995ed2ace/upstream/lab2/lab2_1/build/sim/vcs/forward_20261207T131904Z_b74929df/compile/simv', '+program=program.mem', '+max_cycles=2000000']
+WARNING: /workspace/scratch/2c6995ed2ace/upstream/lab2/lab2_1/testbench/testbench.sv:117: $readmemh: Standard inconsistency, following 1364-2005.
+WARNING: /workspace/scratch/2c6995ed2ace/upstream/lab2/lab2_1/testbench/testbench.sv:117: $readmemh(program.mem): Not enough words in the file for the requested range [0:8191].
+[RESULT] cycles=67 instructions=13 terminal_status=2
+
+=== saxpy.s ===
+COMMAND: ['/workspace/scratch/2c6995ed2ace/local-tools/usr/bin/vvp', '/workspace/scratch/2c6995ed2ace/upstream/lab2/lab2_1/build/sim/vcs/forward_20261207T131904Z_b74929df/compile/simv', '+program=program.mem', '+max_cycles=2000000']
+WARNING: /workspace/scratch/2c6995ed2ace/upstream/lab2/lab2_1/testbench/testbench.sv:117: $readmemh: Standard inconsistency, following 1364-2005.
+WARNING: /workspace/scratch/2c6995ed2ace/upstream/lab2/lab2_1/testbench/testbench.sv:117: $readmemh(program.mem): Not enough words in the file for the requested range [0:8191].
+[RESULT] cycles=503 instructions=186 terminal_status=2
+
+=== simplew.s ===
+COMMAND: ['/workspace/scratch/2c6995ed2ace/local-tools/usr/bin/vvp', '/workspace/scratch/2c6995ed2ace/upstream/lab2/lab2_1/build/sim/vcs/forward_20261207T131904Z_b74929df/compile/simv', '+program=program.mem', '+max_cycles=2000000']
+WARNING: /workspace/scratch/2c6995ed2ace/upstream/lab2/lab2_1/testbench/testbench.sv:117: $readmemh: Standard inconsistency, following 1364-2005.
+WARNING: /workspace/scratch/2c6995ed2ace/upstream/lab2/lab2_1/testbench/testbench.sv:117: $readmemh(program.mem): Not enough words in the file for the requested range [0:8191].
+[RESULT] cycles=863 instructions=280 terminal_status=2
+
+=== sort.s ===
+COMMAND: ['/workspace/scratch/2c6995ed2ace/local-tools/usr/bin/vvp', '/workspace/scratch/2c6995ed2ace/upstream/lab2/lab2_1/build/sim/vcs/forward_20261207T131904Z_b74929df/compile/simv', '+program=program.mem', '+max_cycles=2000000']
+WARNING: /workspace/scratch/2c6995ed2ace/upstream/lab2/lab2_1/testbench/testbench.sv:117: $readmemh: Standard inconsistency, following 1364-2005.
+WARNING: /workspace/scratch/2c6995ed2ace/upstream/lab2/lab2_1/testbench/testbench.sv:117: $readmemh(program.mem): Not enough words in the file for the requested range [0:8191].
+[RESULT] cycles=3503 instructions=1350 terminal_status=2
+
+=== strcmpw.s ===
+COMMAND: ['/workspace/scratch/2c6995ed2ace/local-tools/usr/bin/vvp', '/workspace/scratch/2c6995ed2ace/upstream/lab2/lab2_1/build/sim/vcs/forward_20261207T131904Z_b74929df/compile/simv', '+program=program.mem', '+max_cycles=2000000']
+WARNING: /workspace/scratch/2c6995ed2ace/upstream/lab2/lab2_1/testbench/testbench.sv:117: $readmemh: Standard inconsistency, following 1364-2005.
+WARNING: /workspace/scratch/2c6995ed2ace/upstream/lab2/lab2_1/testbench/testbench.sv:117: $readmemh(program.mem): Not enough words in the file for the requested range [0:8191].
+[RESULT] cycles=588 instructions=211 terminal_status=2
+
+=== strcpyw.s ===
+COMMAND: ['/workspace/scratch/2c6995ed2ace/local-tools/usr/bin/vvp', '/workspace/scratch/2c6995ed2ace/upstream/lab2/lab2_1/build/sim/vcs/forward_20261207T131904Z_b74929df/compile/simv', '+program=program.mem', '+max_cycles=2000000']
+WARNING: /workspace/scratch/2c6995ed2ace/upstream/lab2/lab2_1/testbench/testbench.sv:117: $readmemh: Standard inconsistency, following 1364-2005.
+WARNING: /workspace/scratch/2c6995ed2ace/upstream/lab2/lab2_1/testbench/testbench.sv:117: $readmemh(program.mem): Not enough words in the file for the requested range [0:8191].
+[RESULT] cycles=9052 instructions=2725 terminal_status=2
+
+=== strlenw.s ===
+COMMAND: ['/workspace/scratch/2c6995ed2ace/local-tools/usr/bin/vvp', '/workspace/scratch/2c6995ed2ace/upstream/lab2/lab2_1/build/sim/vcs/forward_20261207T131904Z_b74929df/compile/simv', '+program=program.mem', '+max_cycles=2000000']
+WARNING: /workspace/scratch/2c6995ed2ace/upstream/lab2/lab2_1/testbench/testbench.sv:117: $readmemh: Standard inconsistency, following 1364-2005.
+WARNING: /workspace/scratch/2c6995ed2ace/upstream/lab2/lab2_1/testbench/testbench.sv:117: $readmemh(program.mem): Not enough words in the file for the requested range [0:8191].
+[RESULT] cycles=483 instructions=105 terminal_status=2
+

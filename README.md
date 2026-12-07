@@ -3,6 +3,7 @@
 北京大学《AI-Aided Digital System and Architecture Design》2026 秋季 Lab 2 实现。包含 Alpha 教学子集五级流水线 CPU、参数化二维卷积核、五种配置的公开测试证据与可复现的设计探索。
 
 - [中文实验报告（PDF）](docs/Lab2_Report_teamxx.pdf) · [报告源文档](docs/REPORT.md)
+- [实验打包（ZIP）](Lab2_Report_teamxx.zip)
 - [交接与 xLab 复现步骤](HANDOFF.md)
 - [功能测试、通用综合和环境检查](results/)
 

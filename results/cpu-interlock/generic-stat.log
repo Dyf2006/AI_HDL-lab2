@@ -1,0 +1,35 @@
+
+14. Executing CHECK pass (checking for obvious problems).
+Checking module core_area...
+Found and reported 0 problems.
+
+15. Printing statistics.
+
+=== core_area ===
+
+   Number of wires:               3227
+   Number of wire bits:          70449
+   Number of public wires:         517
+   Number of public wire bits:   18362
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:              48331
+     $_AND_                       8367
+     $_DFFE_PP_                  13712
+     $_DFF_P_                       31
+     $_MUX_                      17199
+     $_NOT_                        551
+     $_OR_                        3641
+     $_SDFFCE_PN0P_                  2
+     $_SDFFCE_PP0P_                  2
+     $_SDFFCE_PP1P_                  2
+     $_SDFFE_PP0N_                   1
+     $_SDFFE_PP0P_                 204
+     $_SDFF_PP0_                     9
+     $_SDFF_PP1_                    29
+     $_XOR_                       4581
+
+End of script. Logfile hash: 9eec6aa2fd, CPU: user 14.58s system 0.48s, MEM: 203.11 MB peak
+Yosys 0.23 (git sha1 7ce5011c24b)
+Time spent: 24% 23x opt_merge (3 sec), 22% 38x opt_expr (3 sec), ...

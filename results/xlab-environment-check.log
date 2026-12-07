@@ -1,0 +1,14 @@
+Mon Dec  7 13:20:27 UTC 2026
+Missing /etc/profile.d/eda.sh
+python3 dse/dse.py run  --name forward
+DSE failed: Cannot find Genus; run: source /etc/profile.d/eda.sh
+make: *** [Makefile:35: dse] Error 1
+python3 dse/dse.py run --name lanes2
+DSE failed: Cannot find Genus; run: source /etc/profile.d/eda.sh
+make: *** [Makefile:13: dse] Error 1
+python3 dse/dse.py prepare-lib
+DSE failed: [Errno 2] No such file or directory: '/opt/eda/Cadence/INNOVUS211/share/FoundationFlows/EXAMPLES/INNOVUS/DESIGN/GPDK/LIBS/GPDK045/timing/typical.lib'
+make: *** [Makefile:38: dse-lib] Error 1
+python3 dse/dse.py prepare-lib
+DSE failed: [Errno 2] No such file or directory: '/opt/eda/Cadence/INNOVUS211/share/FoundationFlows/EXAMPLES/INNOVUS/DESIGN/GPDK/LIBS/GPDK045/timing/typical.lib'
+make: *** [Makefile:16: dse-lib] Error 1
