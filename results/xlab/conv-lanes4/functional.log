@@ -1,0 +1,77 @@
+mkdir -p build/vcs
+vcs -full64 -sverilog -top conv_accel_tb -f run/conv.f  -Mdir=build/vcs/csrc -o build/vcs/simv -l build/vcs/compile.log
+                         Chronologic VCS (TM)
+      Version Q-2020.03-SP2-7_Full64 -- Mon Dec  7 15:44:40 2026
+               Copyright (c) 1991-2020 by Synopsys Inc.
+                         ALL RIGHTS RESERVED
+
+This program is proprietary and confidential information of Synopsys Inc.
+and may be used and disclosed only as authorized in a license agreement
+controlling such use and disclosure.
+
+Parsing design file 'src/conv_accel.v'
+Parsing design file 'src/conv_accel_tb.sv'
+Top Level Modules:
+       conv_accel_tb
+TimeScale is 1 ns / 1 ps
+
+Warning-[SIOB] Select index out of bounds
+src/conv_accel_tb.sv, 345
+"image[((((IN_H * IN_W) - 1) * IN_C) + 1)]"
+  The select index is out of declared bounds : [5:0].
+  In module instance : c01 
+  In module : conv_accel_case.
+
+Starting vcs inline pass...
+
+2 modules and 0 UDP read.
+recompiling module conv_accel_case
+recompiling module conv_accel_tb
+Both modules done.
+make[1]: Entering directory '/home/xlab-user/aihdl-lab2/work/lanes4/lab2_2/build/vcs/csrc'
+make[1]: Leaving directory '/home/xlab-user/aihdl-lab2/work/lanes4/lab2_2/build/vcs/csrc'
+make[1]: Entering directory '/home/xlab-user/aihdl-lab2/work/lanes4/lab2_2/build/vcs/csrc'
+rm -f _cuarc*.so _csrc*.so pre_vcsobj_*.so share_vcsobj_*.so
+if [ -x /home/xlab-user/aihdl-lab2/work/lanes4/lab2_2/build/vcs/simv ]; then chmod a-x /home/xlab-user/aihdl-lab2/work/lanes4/lab2_2/build/vcs/simv; fi
+g++  -o /home/xlab-user/aihdl-lab2/work/lanes4/lab2_2/build/vcs/simv      -rdynamic  -Wl,-rpath='$ORIGIN'/simv.daidir -Wl,-rpath=./simv.daidir -Wl,-rpath=/opt/eda/Synopsys/vcs/Q-2020.03-SP2-7/linux64/lib -L/opt/eda/Synopsys/vcs/Q-2020.03-SP2-7/linux64/lib  -Wl,-rpath-link=./  /usr/lib64/libnuma.so.1   objs/amcQw_d.o   _268801_archive_1.so  SIM_l.o      rmapats_mop.o rmapats.o rmar.o rmar_nd.o  rmar_llvm_0_1.o rmar_llvm_0_0.o          -lvirsim -lerrorinf -lsnpsmalloc -lvfs    -lvcsnew -lsimprofile -luclinative /opt/eda/Synopsys/vcs/Q-2020.03-SP2-7/linux64/lib/vcs_tls.o   -Wl,-whole-archive  -lvcsucli    -Wl,-no-whole-archive          /opt/eda/Synopsys/vcs/Q-2020.03-SP2-7/linux64/lib/vcs_save_restore_new.o -ldl  -lc -lm -lpthread -ldl 
+/home/xlab-user/aihdl-lab2/work/lanes4/lab2_2/build/vcs/simv up to date
+make[1]: Leaving directory '/home/xlab-user/aihdl-lab2/work/lanes4/lab2_2/build/vcs/csrc'
+CPU time: 2.046 seconds to compile + 1.141 seconds to elab + .396 seconds to link
+rm -f build/vcs/sim.log
+cd build/vcs && ./simv   -l sim.log
+Chronologic VCS simulator copyright 1991-2020
+Contains Synopsys proprietary information.
+Compiler version Q-2020.03-SP2-7_Full64; Runtime version Q-2020.03-SP2-7_Full64;  Dec  7 15:44 2026
+[FRAME] C01 frame 1: 4 outputs in 8 cycles
+[PASS] C01 tiny_signed
+[FRAME] C05 frame 1: reset during a stall after 2/12 outputs
+[FRAME] C02 frame 1: 2 outputs in 18 cycles
+[PASS] C02 signed_extremes
+[FRAME] C05 frame 2: 12 outputs in 36 cycles
+[PASS] C05 reset_and_recovery
+[FRAME] C04 frame 1: 18 outputs in 108 cycles
+[FRAME] C04 frame 2: 18 outputs in 108 cycles
+[PASS] C04 rectangular_stride_and_busy
+[FRAME] C08 frame 1: 90 outputs in 540 cycles
+[PASS] C08 signed_cancellation
+[FRAME] C09 frame 1: 90 outputs in 540 cycles
+[PASS] C09 dense_seed37
+[FRAME] C10 frame 1: 90 outputs in 540 cycles
+[FRAME] C03 frame 1: 90 outputs in 594 cycles
+[FRAME] C06 frame 1: 90 outputs in 594 cycles
+[FRAME] C07 frame 1: 90 outputs in 594 cycles
+[FRAME] C10 frame 2: 90 outputs in 540 cycles
+[PASS] C10 dense_reload_seed83_109
+[FRAME] C03 frame 2: 90 outputs in 594 cycles
+[PASS] C03 padding_and_backpressure
+[FRAME] C06 frame 2: 90 outputs in 594 cycles
+[PASS] C06 zero_after_nonzero
+[FRAME] C07 frame 2: 90 outputs in 540 cycles
+[PASS] C07 sparse_corner_channels
+ALL TEST CASES PASSED (10/10)
+$finish called from file "src/conv_accel_tb.sv", line 499.
+$finish at simulation time 13816 ns
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 13816000 ps
+CPU Time:      1.130 seconds;       Data structure size:   0.1Mb
+Mon Dec  7 15:45:01 2026

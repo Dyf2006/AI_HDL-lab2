@@ -2,9 +2,31 @@
 
 ## 当前状态
 
-- **实现与公开功能验证已完成。** Icarus 11.0 对 CPU 的互锁与 MEM 前馈配置各通过 56/56；卷积 1、2、4 路配置各通过 10/10。配置及完整证据在 [results](results/)。
-- **课程口径结果待测。** xLab 上还需跑 VCS 或 Xcelium，再用 Genus + GPDK045 获得五个配置的标准单元面积和最差 slack。当前仓库的 Yosys 单元数是结构代理指标。
-- **提交前还需填写实际组号。** PDF 和 ZIP 使用 teamxx 占位。教学网由组长提交。
+- xLab VCS 已完成五组功能验证。CPU 两组各 56/56，卷积三组各 10/10。
+- 卷积三组已完成 Genus/GPDK045 测量并满足 10 ns。CPU 两组的归档缺少综合汇总和内部日志，待从原运行目录提取或重跑。
+- 提交前还需填写实际组号。PDF 和 ZIP 使用 teamxx 占位，由组长上传教学网。
+
+### 从原 xLab 运行目录提取 CPU 诊断
+
+在 xLab Bash 终端执行下列命令。命令沿用 DSE 日志里的实际路径，只收集存在的诊断文件。
+
+```bash
+cd ~/aihdl-lab2
+mkdir -p cpu-genus-diagnostics
+for name in cpu-forward cpu-interlock; do
+    mkdir -p "cpu-genus-diagnostics/$name"
+    for log in xlab-results/"$name".*/dse.log; do
+        [ -f "$log" ] || continue
+        run=$(sed -n 's/^Run directory: //p' "$log" | tail -1)
+        [ -d "$run" ] || continue
+        for file in summary.json summary.csv run_manifest.json genus.log area.rpt timing.rpt check_design.rpt check_design_mapped.rpt; do
+            [ ! -f "$run/$file" ] || cp "$run/$file" "cpu-genus-diagnostics/$name/"
+        done
+    done
+done
+find cpu-genus-diagnostics -type f
+tar -czf cpu-genus-diagnostics.tar.gz cpu-genus-diagnostics
+```
 
 ## 1. 准备官方实验包
 
@@ -14,7 +36,7 @@
 40c4c174861cb47d7198601c918dc75669138e6dc93ac85a6f907c6f27735cc4
 ```
 
-使用 Python 3.9 或更新版本。将仓库和解压文件放在 xLab 可读写路径，进入仓库根目录。以下命令各创建一个新工作树，官方目录保持原样；每棵工作树可保存相同源文件的完整验证和综合输出。
+如果先前的解压包在旧版 Python 上出现 Path.is_relative_to 报错，请使用当前仓库的 overlay.py。将仓库和解压文件放在 xLab 可读写路径，进入仓库根目录。以下命令各创建一个新工作树，官方目录保持原样；每棵工作树可保存相同源文件的完整验证和综合输出。
 
 ```bash
 REPO="$PWD"

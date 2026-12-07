@@ -1,0 +1,24 @@
+{
+  "name": "conv-lanes2",
+  "status": "ok",
+  "architecture_params": {},
+  "functional_params": {
+    "IN_H": 5,
+    "IN_W": 6,
+    "IN_C": 2,
+    "OUT_C": 3,
+    "K_H": 3,
+    "K_W": 3,
+    "STRIDE": 1,
+    "PAD": 1
+  },
+  "clock_period_ns": 10.0,
+  "run_directory": "/home/xlab-user/aihdl-lab2/work/default/lab2_2/build/dse/runs/conv-lanes2_20261207T150334Z_a8e3791b",
+  "library_reused": false,
+  "functional_test": "not_run_by_dse",
+  "mapped_top": "conv_accel_IN_H5_IN_W6_IN_C2_OUT_C3_K_H3_K_W3_STRIDE1_PAD1",
+  "cell_count": 2307,
+  "cell_area_um2": 10183.46,
+  "worst_slack_ns": 4.947,
+  "timing_met": true
+}

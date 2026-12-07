@@ -1,0 +1,2 @@
+name,status,cell_count,cell_area_um2,worst_slack_ns,timing_met,clock_period_ns,architecture_params,run_directory
+conv-lanes4,ok,3072,12246.045,4.835,True,10.0,{},/home/xlab-user/aihdl-lab2/work/lanes4/lab2_2/build/dse/runs/conv-lanes4_20261207T154506Z_7471922a

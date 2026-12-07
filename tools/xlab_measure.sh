@@ -27,13 +27,13 @@ if [[ $kind == cpu ]]; then
     test -f "$summary"
     cp "$summary" "$archive/simulation_summary.json"
     cp "$(dirname "$summary")/cases.csv" "$archive/cases.csv"
-    make dse "SIM_SUMMARY=$summary" "DSE_ARGS=--name $name" | tee "$archive/dse.log"
+    make dse "SIM_SUMMARY=$summary" "DSE_ARGS=--name $name" 2>&1 | tee "$archive/dse.log"
 else
     make "$sim" | tee "$archive/functional.log"
     cp "build/$sim/sim.log" "$archive/sim.log"
     sha256sum src/conv_accel.v > "$archive/rtl.sha256"
     grep -E '^\[FRAME\] (C09 frame 1|C10 frame [12]):' "$archive/sim.log" > "$archive/benchmark.log"
-    make dse "DSE_ARGS=--name $name" | tee "$archive/dse.log"
+    make dse "DSE_ARGS=--name $name" 2>&1 | tee "$archive/dse.log"
 fi
 
 run=$(sed -n 's/^Run directory: //p' "$archive/dse.log" | head -n 1)

@@ -1,6 +1,6 @@
 experiment,configuration,function_passed,performance_metric,performance,yosys_generic_cells,genus_area_um2,worst_slack_ns,official_timing_met,official_status
-cpu,interlock,56/56,mean_cpi,3.545845347,48331,,,,pending_xlab
-cpu,forward,56/56,mean_cpi,3.315439021,48630,,,,pending_xlab
-conv,lanes1,10/10,mean_frame_cycles,1710,3538,,,,pending_xlab
-conv,lanes2,10/10,mean_frame_cycles,900,5376,,,,pending_xlab
-conv,lanes4,10/10,mean_frame_cycles,540,8044,,,,pending_xlab
+cpu,interlock,56/56,mean_cpi,3.545845347,48331,,,,cpu_genus_diagnostics_needed
+cpu,forward,56/56,mean_cpi,3.315439021,48630,,,,cpu_genus_diagnostics_needed
+conv,lanes1,10/10,mean_frame_cycles,1710,3538,9839.767,5.220,true,pareto
+conv,lanes2,10/10,mean_frame_cycles,900,5376,10183.460,4.947,true,pareto
+conv,lanes4,10/10,mean_frame_cycles,540,8044,12246.045,4.835,true,pareto

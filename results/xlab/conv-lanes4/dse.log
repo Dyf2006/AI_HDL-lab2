@@ -1,0 +1,5 @@
+python3 dse/dse.py run --name conv-lanes4
+Prepared library: /home/xlab-user/aihdl-lab2/work/lanes4/lab2_2/build/dse/lib/aiarch_lab2_2.lib
+Run directory: /home/xlab-user/aihdl-lab2/work/lanes4/lab2_2/build/dse/runs/conv-lanes4_20261207T154506Z_7471922a
+Cell Area: 12246.045 um^2; cells: 3072; worst slack: 4.835 ns; timing: MET
+Summary: /home/xlab-user/aihdl-lab2/work/lanes4/lab2_2/build/dse/runs/conv-lanes4_20261207T154506Z_7471922a/summary.json
