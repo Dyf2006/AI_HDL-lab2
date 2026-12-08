@@ -1,0 +1,88 @@
+{
+  "conditions": {
+    "top": "core_area",
+    "corner": "typical, 1.2 V, 25 C",
+    "clock_period_ns": 30.0,
+    "clock_model": "ideal",
+    "input_delay_ns": 1.0,
+    "output_delay_ns": 1.0,
+    "data_input_transition_ns": 0.1,
+    "output_load_pf": 0.01,
+    "synthesis_effort": "medium",
+    "max_cpus": 2,
+    "area_unit": "um^2",
+    "power_analysis": false,
+    "area_boundary": "CPU hardware, including used register-file/cache logic; excludes external memory model and stage debug pins"
+  },
+  "constraint_sha256": "4c330f073429f2e7c6caa5190c9c8aaa218af5ca979c0f86498db3cc5d72a1d3",
+  "wrapper_sha256": "b1e23271183a8a33e29fb2edb7df30e74ad05bf82a54e110009cf1ad51c37017",
+  "synthesis_script_sha256": "3cb4a2f138777221b26637869220655d7bb0902ee435982199388bc303d49ab4",
+  "library_sha256": "c74ba5e309a8dcdf73d3ee303b1a367b6d798d82fdd480cca7f8b5c055dbe2af",
+  "input_files": [
+    {
+      "path": "dse/rtl.f",
+      "sha256": "2342b07efe742242c136c60a1a9c6808726f2bbc12a0342a38bdd7adb0df4417"
+    },
+    {
+      "path": "sys_defs.vh",
+      "sha256": "4a241796b13fb1bbeee31ffe29cf52e5e4f2f24b0011c43721b7255bb16e8983"
+    },
+    {
+      "path": "verilog/cachemem.v",
+      "sha256": "36ee837a06e0dab85f13b37222381b6f7187867496f123d9f0261a80c3ccb508"
+    },
+    {
+      "path": "verilog/ex_stage.v",
+      "sha256": "6a8c255e9a31aa0d416a0e3b78d12ee900f22f732115b0640c4c64330160b848"
+    },
+    {
+      "path": "verilog/icache.v",
+      "sha256": "c2b46862dbfeb647401eedf8fd7b55606205b963a0430d355d70179c032da8d1"
+    },
+    {
+      "path": "verilog/id_stage.v",
+      "sha256": "9f7b5c6f74e4e545ddc3055f5067fe31aeaf78d82278e47824863301e62cb581"
+    },
+    {
+      "path": "verilog/if_stage.v",
+      "sha256": "f6b3b129c3f6920968baee37e896f54fdc4731fb94e8e82eb7f7757886b45ef3"
+    },
+    {
+      "path": "verilog/mem_stage.v",
+      "sha256": "8d8a4fc5bd539a03a76abd8e1c0a5c13146b0f02ad4da4ea40daee64b40e56f2"
+    },
+    {
+      "path": "verilog/pipeline.v",
+      "sha256": "01e9b1b0424dcaaa0235181bc50e404580c884ae1f6775ad3113932743b95318"
+    },
+    {
+      "path": "verilog/regfile.v",
+      "sha256": "1b83b2e12e73110bf211ae75709cc44e0a0db19d2a523e2ce42589ff3647d9fa"
+    },
+    {
+      "path": "verilog/wb_stage.v",
+      "sha256": "7bc3a44740468f1f5149fb94ad997bea9b6146c33c1337e40a1c43f7eb40ddce"
+    }
+  ],
+  "rtl_fingerprint": "0e7900fa2208a77b380a774574e2c2e194d852fea685f4becafc213467cb9690",
+  "rtl_files": [
+    "verilog/pipeline.v",
+    "verilog/regfile.v",
+    "verilog/icache.v",
+    "verilog/if_stage.v",
+    "verilog/id_stage.v",
+    "verilog/ex_stage.v",
+    "verilog/mem_stage.v",
+    "verilog/wb_stage.v",
+    "verilog/cachemem.v"
+  ],
+  "genus_executable": "/opt/eda/Cadence/GENUS191/bin/genus",
+  "created_utc": "20261208T111638Z",
+  "runner_sha256": "0bcf27db4837312142164d1cad92e6ed975f2c60076f2c3f3e957036006fcb86",
+  "comparison_fingerprint": "93bc617972ec7ed8107d6d33767297c5fc3ff5a202b526f07903b3e59f45b085",
+  "simulation_summary": {
+    "path": "/home/xlab-user/aihdl-lab2/xlab-results/cpu-interlock.m7mDvL/simulation_summary.json",
+    "sha256": "69f8b0634ca703a706e48de551a65aac3c19d7b93290fbcce4599b7e3f43c6bd",
+    "validation_fingerprint": "bedbd8b4b8569f295087aafaed367ce0ee30e0c5a8d8eb9b51d6b24cbe152b67"
+  }
+}

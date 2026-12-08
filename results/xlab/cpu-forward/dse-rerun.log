@@ -1,0 +1,6 @@
+python3 dse/dse.py run --sim-summary "/home/xlab-user/aihdl-lab2/xlab-results/cpu-forward.6rD6GE/simulation_summary.json" --name cpu-forward
+Reusing library: /home/xlab-user/aihdl-lab2/work/default/lab2_1/build/dse/lib/aiarch_lab2_1.lib
+Run directory: /home/xlab-user/aihdl-lab2/work/default/lab2_1/build/dse/runs/cpu-forward_20261208T110406Z_8a67307f
+Cell Area: 147856.629 um^2; cells: 32889; worst slack: 19.656 ns; timing: MET
+Mean CPI: 3.315439021; eligible: True
+Summary: /home/xlab-user/aihdl-lab2/work/default/lab2_1/build/dse/runs/cpu-forward_20261208T110406Z_8a67307f/summary.json

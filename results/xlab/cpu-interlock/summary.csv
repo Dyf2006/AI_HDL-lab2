@@ -1,0 +1,2 @@
+name,status,cell_count,cell_area_um2,worst_slack_ns,timing_met,clock_period_ns,mean_cpi,eligible,rtl_fingerprint,comparison_fingerprint,run_directory
+cpu-interlock,ok,32645,147537.013,19.646,True,30.0,3.545845347039553,True,0e7900fa2208a77b380a774574e2c2e194d852fea685f4becafc213467cb9690,93bc617972ec7ed8107d6d33767297c5fc3ff5a202b526f07903b3e59f45b085,/home/xlab-user/aihdl-lab2/work/interlock/lab2_1/build/dse/runs/cpu-interlock_20261208T111638Z_e4bee306

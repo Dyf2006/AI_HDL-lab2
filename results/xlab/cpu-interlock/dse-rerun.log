@@ -1,0 +1,6 @@
+python3 dse/dse.py run --sim-summary "/home/xlab-user/aihdl-lab2/xlab-results/cpu-interlock.m7mDvL/simulation_summary.json" --name cpu-interlock
+Reusing library: /home/xlab-user/aihdl-lab2/work/interlock/lab2_1/build/dse/lib/aiarch_lab2_1.lib
+Run directory: /home/xlab-user/aihdl-lab2/work/interlock/lab2_1/build/dse/runs/cpu-interlock_20261208T111638Z_e4bee306
+Cell Area: 147537.013 um^2; cells: 32645; worst slack: 19.646 ns; timing: MET
+Mean CPI: 3.545845347; eligible: True
+Summary: /home/xlab-user/aihdl-lab2/work/interlock/lab2_1/build/dse/runs/cpu-interlock_20261208T111638Z_e4bee306/summary.json

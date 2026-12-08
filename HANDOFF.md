@@ -2,31 +2,9 @@
 
 ## 当前状态
 
-- xLab VCS 已完成五组功能验证。CPU 两组各 56/56，卷积三组各 10/10。
-- 卷积三组已完成 Genus/GPDK045 测量并满足 10 ns。CPU 两组的归档缺少综合汇总和内部日志，待从原运行目录提取或重跑。
-- 提交前还需填写实际组号。PDF 和 ZIP 使用 teamxx 占位，由组长上传教学网。
+team01 的五组配置均完成 VCS 和 Genus/GPDK045 验证。CPU 两组满足 30 ns，卷积三组满足 10 ns。首次 CPU 综合中断后复用 VCS 汇总成功重跑。最终证据见 [results/xlab](results/xlab/)。
 
-### 从原 xLab 运行目录提取 CPU 诊断
-
-在 xLab Bash 终端执行下列命令。命令沿用 DSE 日志里的实际路径，只收集存在的诊断文件。
-
-```bash
-cd ~/aihdl-lab2
-mkdir -p cpu-genus-diagnostics
-for name in cpu-forward cpu-interlock; do
-    mkdir -p "cpu-genus-diagnostics/$name"
-    for log in xlab-results/"$name".*/dse.log; do
-        [ -f "$log" ] || continue
-        run=$(sed -n 's/^Run directory: //p' "$log" | tail -1)
-        [ -d "$run" ] || continue
-        for file in summary.json summary.csv run_manifest.json genus.log area.rpt timing.rpt check_design.rpt check_design_mapped.rpt; do
-            [ ! -f "$run/$file" ] || cp "$run/$file" "cpu-genus-diagnostics/$name/"
-        done
-    done
-done
-find cpu-genus-diagnostics -type f
-tar -czf cpu-genus-diagnostics.tar.gz cpu-genus-diagnostics
-```
+**提交文件** [Lab2_Report_team01.zip](Lab2_Report_team01.zip)，由组长上传教学网。下文命令可用于复现。
 
 ## 1. 准备官方实验包
 
@@ -73,7 +51,7 @@ bash "$REPO/tools/xlab_measure.sh" "$RUNS/lanes4"    "$ARCHIVE" conv conv-lanes4
 1. CPU 归档校验两份仿真各 56/56 和平均 CPI，检查每组综合的 rtl_fingerprint、validation_fingerprint、comparison_fingerprint 及 eligible 字段。两种不同源码的 RTL 指纹应不同，统一验证环境和比较条件的对应指纹应一致。
 2. 卷积每组确认 10/10，保存 C09 第 1 帧及 C10 第 1、2 帧的周期、平均值和同配置综合记录。核对实际参数、10 ns 时钟和 timing_met。
 3. 把 Genus Cell Area、slack 和时序通过状态补入 [报告](docs/REPORT.md)。只用功能全过且时序达标的点求面积与性能的 Pareto 前沿。保留完整仿真汇总、综合 summary.json、summary.csv 和 run_manifest.json。
-4. 重新导出 PDF 并核对中文、表格和两张波形。按实际组号重命名为 Lab2_Report_teamxx.pdf 和 Lab2_Report_teamxx.zip。ZIP 只含相对路径下的实现、清单、报告和选定日志，不含官方测试资产、PDK、VCD 原始文件或整个 build。
+4. 重新导出 PDF 并核对中文、表格和两张波形。使用本组文件名 Lab2_Report_team01.pdf 和 Lab2_Report_team01.zip。ZIP 只含相对路径下的实现、清单、报告和选定日志，不含官方测试资产、PDK、VCD 原始文件或整个 build。
 
 ## 本地复现
 

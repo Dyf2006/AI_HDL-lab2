@@ -1,0 +1,2 @@
+name,status,cell_count,cell_area_um2,worst_slack_ns,timing_met,clock_period_ns,mean_cpi,eligible,rtl_fingerprint,comparison_fingerprint,run_directory
+cpu-forward,ok,32889,147856.629,19.656,True,30.0,3.3154390209784035,True,c95d3ca103a1914f6f06579b5fb6fa4d7961fa863d6ebb4158b2e1a96853dcf0,93bc617972ec7ed8107d6d33767297c5fc3ff5a202b526f07903b3e59f45b085,/home/xlab-user/aihdl-lab2/work/default/lab2_1/build/dse/runs/cpu-forward_20261208T110406Z_8a67307f

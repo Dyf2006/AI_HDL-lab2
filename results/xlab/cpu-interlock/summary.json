@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "name": "cpu-interlock",
+  "status": "ok",
+  "clock_period_ns": 30.0,
+  "rtl_fingerprint": "0e7900fa2208a77b380a774574e2c2e194d852fea685f4becafc213467cb9690",
+  "run_directory": "/home/xlab-user/aihdl-lab2/work/interlock/lab2_1/build/dse/runs/cpu-interlock_20261208T111638Z_e4bee306",
+  "library_reused": true,
+  "mean_cpi": 3.545845347039553,
+  "eligible": true,
+  "functional_test": "passed_56_of_56",
+  "eligibility_reasons": [],
+  "validation_fingerprint": "bedbd8b4b8569f295087aafaed367ce0ee30e0c5a8d8eb9b51d6b24cbe152b67",
+  "simulation_summary_sha256": "69f8b0634ca703a706e48de551a65aac3c19d7b93290fbcce4599b7e3f43c6bd",
+  "comparison_fingerprint": "93bc617972ec7ed8107d6d33767297c5fc3ff5a202b526f07903b3e59f45b085",
+  "mapped_top": "core_area",
+  "cell_count": 32645,
+  "cell_area_um2": 147537.013,
+  "worst_slack_ns": 19.646,
+  "timing_met": true
+}

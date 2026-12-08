@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "name": "cpu-forward",
+  "status": "ok",
+  "clock_period_ns": 30.0,
+  "rtl_fingerprint": "c95d3ca103a1914f6f06579b5fb6fa4d7961fa863d6ebb4158b2e1a96853dcf0",
+  "run_directory": "/home/xlab-user/aihdl-lab2/work/default/lab2_1/build/dse/runs/cpu-forward_20261208T110406Z_8a67307f",
+  "library_reused": true,
+  "mean_cpi": 3.3154390209784035,
+  "eligible": true,
+  "functional_test": "passed_56_of_56",
+  "eligibility_reasons": [],
+  "validation_fingerprint": "bedbd8b4b8569f295087aafaed367ce0ee30e0c5a8d8eb9b51d6b24cbe152b67",
+  "simulation_summary_sha256": "e4f14c76c3ea7afd11bba121671b6e45611fef06938cc620ff22fa2f5f3a9695",
+  "comparison_fingerprint": "93bc617972ec7ed8107d6d33767297c5fc3ff5a202b526f07903b3e59f45b085",
+  "mapped_top": "core_area",
+  "cell_count": 32889,
+  "cell_area_um2": 147856.629,
+  "worst_slack_ns": 19.656,
+  "timing_met": true
+}
